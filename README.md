@@ -1,4 +1,4 @@
-I used be called a designer. Not sure what I'm called these days. Doesn't really matter.
+I used to be called a designer. Not sure what I am these days. Doesn't really matter.
 
 **Helpful links**
 1. [Inspiration](https://zombo.com/)
